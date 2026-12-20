@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+build
+data
+coverage
+package-lock.json
+next-env.d.ts
+*.tsbuildinfo
+*.db
+*.db-shm
+*.db-wal
+seed.json
